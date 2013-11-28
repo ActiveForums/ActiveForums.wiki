@@ -1,6 +1,10 @@
 Welcome to the Active Forums wiki!
 
-* Why we've moved to GitHub
-* Active Forums Contributors Guide (Coming Soon)
-* Active Forums Developers Guide (Coming Soon)
+* [[Why we've moved to GitHub|Why Active Forum has Moved to GitHub]] - Provides a bit of background about the projects move from CodePlex to GitHub.
+
+* Active Forums Contributors Guide (Coming Soon) - Outline the prefered method for working with the source code including which branches to work against, how to name branches, and the proper process for submitting pull requests.
+
+* Active Forums Developer Guide (Coming Soon) - Outline the process for setting up the project in Visual Studio as well as how to build the project and debug the code.
+
+
 
