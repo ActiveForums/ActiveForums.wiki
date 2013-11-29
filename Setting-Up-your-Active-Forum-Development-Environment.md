@@ -28,7 +28,11 @@ Using Git Bash (or any other command window that supports git), change to your [
 
 **Note:** If you didn't delete the ActiveForums directory in step 2, do so now. The clone command will fail if the ActiveForums directory already exists.
 
-Clone your fork using the following command:  git clone [YOUR CLONE URL] ActiveForums
+Clone your fork using the following command:
+
+```shell
+git clone https://github.com/YourGitHubUserName/ActiveForums.git
+```
 
 At this point, you should have a new ActiveForum directory that contains all of the source files including the Visual Studio project and solution files.
 
@@ -57,7 +61,7 @@ One the project has loaded, open the solution explorer window and right click on
 
 Now you need to configure the project so that when you build, the Active Forum dll files are placed into the bin directory of your DNN development instance.
 
-In the solution explorer, right click on the "ActiveForums" project and select "Properties".  This should bring up the properties page for the project.   Click on the "build" tab.  Toward the bottom of the build tab you will see a section titled "Output".   Set the Output path to point to your development instances bin directory.  The correct value should be "..\..\bin\".
+In the solution explorer, right click on the "ActiveForums" project and select "Properties".  This should bring up the properties page for the project.   Click on the "build" tab.  Toward the bottom of the build tab you will see a section titled "Output".   Set the Output path to point to your development instances bin directory.  The correct value should be "..\\..\bin\".
 
 ###Step 8: Building Active Forums###
 
