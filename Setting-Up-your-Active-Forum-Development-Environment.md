@@ -1,7 +1,5 @@
 The purpose of this document is to guide a developer on how to configure, build and test the Active Forums project.  It makes the assumption that you have a version of Visual Studio 2012 and a basic knowledge of how to program in C#/ASP.NET.
 
-##Setting Up Your Development Environment##
-
 ###Step 1: Install DotNetNuke 7.x###
 
 If you don't already have a development instance of DotNetNuke 7.x installed on your system.  Active Forums is currently compiled against the [DNN v7.0.0](https://dotnetnuke.codeplex.com/releases/view/97017) binaries.  If you have a later version of DNN installed, that will work as well, but you will need a copy of the 7.0.0 binaries (dll's) for use as references.  This will be covered more in step 6.
@@ -48,8 +46,7 @@ Setup your project references - If you are using a version of DNN later than ver
 
 Setup your build target -
 
-###Step 7: Build Active Forums###
+###Step 7: Building and Debugging Active Forums###
 
 At this point, you should be able to successfully build the Active Forums project and use it within your DNN development instance.
 
-##Building and Debugging##
