@@ -4,7 +4,7 @@ Welcome to the Active Forums wiki!
 
 * Active Forums Contributors Guide (Coming Soon) - Outline the prefered method for working with the source code including which branches to work against, how to name branches, and the proper process for submitting pull requests.
 
-* Active Forums Developer Guide (Coming Soon) - Outline the process for setting up the project in Visual Studio as well as how to build the project and debug the code.
+* [Active Forums Development Environment Setup Guide](Setting-Up-your-Active-Forum-Development-Environment) - Outline the process for setting up the project in Visual Studio as well as how to build the project and debug the code.
 
 
 
