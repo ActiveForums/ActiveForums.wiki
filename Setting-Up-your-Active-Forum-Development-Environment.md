@@ -28,7 +28,7 @@ Using Git Bash (or any other command window that supports git), change to your [
 
 **Note:** If you didn't delete the ActiveForums directory in step 2, do so now. The clone command will fail if the ActiveForums directory already exists.
 
-Clone your fork using the following command:
+Clone your fork using the following command (updated with your own username).
 
 ```shell
 git clone https://github.com/YourGitHubUserName/ActiveForums.git
@@ -65,5 +65,15 @@ In the solution explorer, right click on the "ActiveForums" project and select "
 
 ###Step 8: Building Active Forums###
 
-At this point, you should be able to successfully build the Active Forums project and use it within your DNN development instance.
+At this point, you should be able to successfully build the Active Forums project and use it within your DNN development instance. You will notice that the project has "Debug" and "Release" configurations defined.
+
+If you wish to debug the project, select the "Debug" configuration and then select "Build Solution" from the "Build" menu.   Once the project has build successfully, you must attach the debugger to the IIS worker process.  To do this, click the "Debug" menu and select "Attach to Process". This will bring up the process selection dialog.  Make sure the "Show processes from all users" checked and select the "w3wp.exe" process.  Click the "Attach" button and follow the prompts to complete the attachment process.
+
+Once you have successfully attached to the process, you will be able to debug the code using breakpoints, etc.  Once you are done debugging, click the "Stop Debugging" button.  Rebuilding the code will also stop the debugging process.
+
+In some cases, you may want to build the Active Forums installation package so you can do a test install in another DNN instance.   To do this, select the "Release" configuration then rebuild the solution.   Once the solution has been successfully built, you should find a new installation package in the [DNNRoot]/DesktopModules/ActiveForums/packages directory.   
+
+##Have Questions?##
+
+If you have questions about the setup process, please review the [Active Forums Development Environment Setup Thread](https://github.com/jbrunken/ActiveForums/issues/14).  If your question is not already covered, please add it.
 
