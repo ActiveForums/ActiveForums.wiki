@@ -1,8 +1,8 @@
-The purpose of this document is to guide a developer on how to configure, build and test the Active Forums project.  It makes the assumption that you have a version of Visual Studio 2012 and a basic knowledge of how to program in C#/ASP.NET.
+The purpose of this document is to guide a developer on how to configure, build and test the Active Forums project.  It makes the assumption that you have a version of Visual Studio 2012 and a basic knowledge Git/GitHub.
 
 ###Step 1: Install DotNetNuke 7.x###
 
-If you don't already have a development instance of DotNetNuke 7.x installed on your system.  Active Forums is currently compiled against the [DNN v7.0.0](https://dotnetnuke.codeplex.com/releases/view/97017) binaries.  If you have a later version of DNN installed, that will work as well, but you will need a copy of the 7.0.0 binaries (dll's) for use as references.  This will be covered more in step 6.
+If you don't already have a development instance of DotNetNuke 7.x installed on your system, you will need to set one up.  Active Forums is currently compiled against the [DNN v7.0.0](https://dotnetnuke.codeplex.com/releases/view/97017) binaries.  If you have a later version of DNN installed, that will work as well, but you will need a copy of the 7.0.0 binaries (dll's) for use as references.  This will be covered more in step 6.
 
 ###Step 2: Install the Latest Active Forum Package###
 
@@ -20,33 +20,46 @@ Next, make sure you have Git installed on your development machine. Git for wind
 
 If you haven't already done so, create an account on GitHub and get your security keys established.  The GitHub for Windows tool linked above provides a very easy way to do this if you're new to Git.  It will automatically generate your security key and associated it with your account.  You can also use it to configure your Git preferneces.
 
-Once you're logged into GitHub, visit the [Active Forums Repository](https://github.com/jbrunken/ActiveForums) and click on the "Fork" button and follow the steps to create your own fork of the project.
+Once you're logged into GitHub, visit the [Active Forums Repository](https://github.com/jbrunken/ActiveForums) and click on the "Fork" button and follow the steps to create your own fork of the project. Once you've created your fork, make note of the clone url displayed in the right hand column on GitHub.  You'll need this in the next step.
 
-Once you've created your fork, make note of the clone url displayed in the right hand column on GitHub.  You'll need this in the next step.
-
-###Step 5: Clone Your Fork to Your Local Repository.###
+###Step 5: Clone the Fork to Your Local Repository.###
 
 Using Git Bash (or any other command window that supports git), change to your [DNN Root]/DesktopModules/.  
 
-_Note: If you didn't delete the ActiveForums directory in step 2, do so now_. 
+**Note:** If you didn't delete the ActiveForums directory in step 2, do so now. The clone command will fail if the ActiveForums directory already exists.
 
 Clone your fork using the following command:  git clone [YOUR CLONE URL] ActiveForums
 
 At this point, you should have a new ActiveForum directory that contains all of the source files including the Visual Studio project and solution files.
 
-###Step 6: Configure Your Visual Studio Project###
+###Step 6: Configure Your Project References ###
 
-Open the Active Forums Solution file.  There are 2 things you will need to configure before you can build the project:
+Open Visual Studio and load the Active Forums solution contained in the [DNN Root]/DesktopModules/ActiveForums directory. 
 
-Setup your project references - If you are using a version of DNN later than version 7.0.0, you will need to get a copy of the 7.0.0 dll files for use as references.   It's helpful to put all of these files into a directory called ActiveForumReferences.  This way you can upgrade your DNN instance without changing your references.   Here is the list of references you will need to add:
+One the project has loaded, open the solution explorer window and right click on "References" under the ActiveForums project.  You will need to add a reference to each of the following files. 
 
-* ref
-* ref
-* ref
+* ClientDependency.Core.dll
+* DotNetNuke.dll
+* DotNetNuke.Web.dll
+* DotNetNuke.Web.Client.dll
+* DotNetNuke.WebControls.dll
+* DotNetNuke.WebUtility.dll
+* Microsoft.ApplicationBlocks.Data.dll
+* Microsoft.Web.Helpers.dll
+* Microsoft.Web.Infrastructure.dll
+* Telerik.Web.UI.dll
 
-Setup your build target -
+**Note:** You will find the dll files in [DNN Root]/bin.  If your DNN development instance is later than version 7.0.0, you should download version 7.0.0 install package and extract the DLL files from the bin directory that it contains.
 
-###Step 7: Building and Debugging Active Forums###
+**Tip:**  You may want to copy the all of the files from the bin directory into a separate directory tree used specifically for references.  For example: c:/dotnetnuke/references/7.0.0.   Using this method, you can upgrade your development instance to whatever version of DNN you like, but still have the Active Forums project build against the required 7.0.0 dll files.
+
+###Step 7: Setup Your Build Target###
+
+Now you need to configure the project so that when you build, the Active Forum dll files are placed into the bin directory of your DNN development instance.
+
+In the solution explorer, right click on the "ActiveForums" project and select "Properties".  This should bring up the properties page for the project.   Click on the "build" tab.  Toward the bottom of the build tab you will see a section titled "Output".   Set the Output path to point to your development instances bin directory.  The correct value should be "..\..\bin\".
+
+###Step 8: Building Active Forums###
 
 At this point, you should be able to successfully build the Active Forums project and use it within your DNN development instance.
 
