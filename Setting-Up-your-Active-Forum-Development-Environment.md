@@ -31,7 +31,7 @@ Using Git Bash (or any other command window that supports git), change to your [
 Clone your fork using the following command (updated with your own username).
 
 ```shell
-git clone https://github.com/YourGitHubUserName/ActiveForums.git
+git clone git@github.com:YourGitUsername/ActiveForums.git
 ```
 
 At this point, you should have a new ActiveForum directory that contains all of the source files including the Visual Studio project and solution files.
