@@ -36,6 +36,8 @@ git clone git@github.com:YourGitUsername/ActiveForums.git
 
 At this point, you should have a new ActiveForum directory that contains all of the source files including the Visual Studio project and solution files.
 
+**Note:** For more information on the Active Forums branching strategy, please see the [[Active Forums Contributors Guide|Active-Forums-Contributors-Guide]]
+
 ###Step 6: Configure Your Project References ###
 
 Open Visual Studio and load the Active Forums solution contained in the [DNN Root]/DesktopModules/ActiveForums directory. 
