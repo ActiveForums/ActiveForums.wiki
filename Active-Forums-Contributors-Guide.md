@@ -53,6 +53,46 @@ Note however, that the push is mainly for show, as the permanent branches should
 
 Also note the --ff-only flag ensures that only fast-forward merges are performed (in case you accidentally do commit to the main branches on your fork without realizing it).
 
+###Feature Branches###
+
+* May branch from: develop
+* Naming convention: anything except master, develop, release-, or hotfix-
+
+Feature branches are used to develop a specific new feature (or set of features) for the next release, or for a future release. The target release for the feature to be incorporated may well be unknown, and the branch will exist as long as that feature is in development. Once it is accepted and ready to be incorporated in the next release, it is merged into the develop branch by an integrator. If the feature is never completed or accepted, it can simply be discarded.
+
+Feature branches typically exist in developer forks, and only for sharing purposes, not in the "blessed", or upstream repository.
+
+###Creating a Feature Branch###
+
+When starting work on a new feature, branch off from the develop branch.
+
+```shell	
+$ git checkout -b myfeature develop
+Switched to a new branch "myfeature"
+Submitting a pull request for a finished feature
+```
+
+Once you have completed development of a feature on a branch, you should first make sure your work is replayed over the latest updates from develop:
+
+```shell	
+$ git fetch upstream
+$ git checkout develop
+Switched to branch {{develop}}
+$ git merge --ff-only upstream/develop
+$ git checkout myfeature
+Switched to branch "myfeature"
+$ git rebase develop
+```
+
+This will make it easier for integrators to incorporate your work without conflict.
+
+Now simply push your feature to your fork (you can do this early on if you want to share your feature branch for collaboration):
+
+```shell	
+$ git push origin myfeature:myfeature
+```
+And you are ready to submit a pull request for your feature branch.
+
 ***
 
 Note: This content was borrowed liberally from [this page](http://rtfm.modx.com/community/contribute/using-git-and-github/community-contributors-guide).
