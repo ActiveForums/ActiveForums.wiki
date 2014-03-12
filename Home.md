@@ -1,3 +1,5 @@
+![Active Forums 5](http://i.imgur.com/zJRm8Cz.png)
+
 Welcome to the Active Forums wiki!
 
 * [[Why we've moved to GitHub|Why Active Forum has Moved to GitHub]] - Provides a bit of background about the projects move from CodePlex to GitHub.
