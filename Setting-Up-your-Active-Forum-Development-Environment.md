@@ -77,5 +77,5 @@ In some cases, you may want to build the Active Forums installation package so y
 
 ##Have Questions?##
 
-If you have questions about the setup process, please review the [Active Forums Development Environment Setup Thread](https://github.com/jbrunken/ActiveForums/issues/14).  If your question is not already covered, please add it.
+If you have questions about the setup process, you can contact the team in [Intelequia Software Solutions](https://www.intelequia.com).
 
