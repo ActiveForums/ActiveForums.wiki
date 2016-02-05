@@ -75,7 +75,5 @@ Once you have successfully attached to the process, you will be able to debug th
 
 In some cases, you may want to build the Active Forums installation package so you can do a test install in another DNN instance.   To do this, select the "Release" configuration then rebuild the solution.   Once the solution has been successfully built, you should find a new installation package in the [DNNRoot]/DesktopModules/ActiveForums/packages directory.   
 
-##Have Questions?##
 
-If you have questions about the setup process, you can contact the team in [Intelequia Software Solutions](https://www.intelequia.com).
 
